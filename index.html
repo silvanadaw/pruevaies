@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi primera web en GitHub Pages</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #007acc;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #005fa3;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🚀 Mi primera web</h1>
+    <p>Publicada con GitHub Pages</p>
+  </header>
+
+  <main>
+    <h2>¡Funciona!</h2>
+    <p>
+      Si estás viendo esta página en tu navegador, GitHub Pages está funcionando correctamente.
+    </p>
+
+    <button onclick="saludar()">Haz clic</button>
+    <p id="mensaje"></p>
+  </main>
+
+  <footer>
+    <p>© 2026 - Hecho con HTML</p>
+  </footer>
+
+  <script>
+    function saludar() {
+      document.getElementById("mensaje").textContent =
+        "¡Hola! El JavaScript también funciona 🎉";
+    }
+  </script>
+
+</body>
+</html>
 
